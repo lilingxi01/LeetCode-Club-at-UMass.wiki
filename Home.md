@@ -1,1 +1,3 @@
-Welcome to the LeetCode-Club-at-UMass wiki!
+你好呀！这里是一份简单的刷题指南，教你如何在LeetCode进行刷题，如何使用本Repo进行提问、打卡、分享。
+
+【正文内容还在写】
